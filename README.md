@@ -85,3 +85,7 @@ Run these commands from the repository root to rebuild the published evidence.
 python scripts/evidence_catalog.py
 python scripts/render_evidence_page.py
 ```
+
+### Observing-condition residual audit
+
+The [seeing audit](research/seeing-residual-audit.json) compares fixed-fit standardized residuals inside and outside ±90 days from peak, splitting at the baseline median seeing of 5.24 pixels. All seven >3-sigma residuals occur among 331 baseline measurements, versus none among 29 event-window measurements. This is an exploratory split with unequal group sizes; it does not establish a causal seeing effect or justify deleting points. Regenerate with `node scripts/audit_seeing_residuals.js`.
