@@ -1,0 +1,58 @@
+{
+  "event": "OGLE-2023-BLG-0100",
+  "source": "data/ogle-2023-blg-0100-fit.json",
+  "source_sha256": "63f39592308728c46747400f5a608fb7ecf1367014ac54658221ccfdd2878a2f",
+  "baseline_abs_day_gt": 90,
+  "baseline_median_seeing_px": 5.24,
+  "bins": [
+    {
+      "name": "baseline",
+      "all": {
+        "n": 331,
+        "median": -0.09017,
+        "median_abs": 0.90813,
+        "rms": 1.2415562867718315,
+        "outliers": 7
+      },
+      "seeing_at_or_below_baseline_median": {
+        "n": 169,
+        "median": 0.19728,
+        "median_abs": 0.90752,
+        "rms": 1.286549207469207,
+        "outliers": 4
+      },
+      "seeing_above_baseline_median": {
+        "n": 162,
+        "median": -0.338825,
+        "median_abs": 0.91275,
+        "rms": 1.1928118778161372,
+        "outliers": 3
+      }
+    },
+    {
+      "name": "event_window",
+      "all": {
+        "n": 29,
+        "median": -0.11681,
+        "median_abs": 1.21045,
+        "rms": 1.3213663321728761,
+        "outliers": 0
+      },
+      "seeing_at_or_below_baseline_median": {
+        "n": 21,
+        "median": -0.07447,
+        "median_abs": 1.32518,
+        "rms": 1.3987315884128053,
+        "outliers": 0
+      },
+      "seeing_above_baseline_median": {
+        "n": 8,
+        "median": -0.7650049999999999,
+        "median_abs": 1.0228549999999998,
+        "rms": 1.0925205573180305,
+        "outliers": 0
+      }
+    }
+  ],
+  "scope": "Exploratory residual audit of a fixed blended fit; no refitting, no independent photometry, no causal seeing claim. Rounded stored residuals, correlated visits and time-dependent observing conditions limit interpretation."
+}
