@@ -89,3 +89,8 @@ python scripts/render_evidence_page.py
 ### Observing-condition residual audit
 
 The [seeing audit](research/seeing-residual-audit.json) compares fixed-fit standardized residuals inside and outside ±90 days from peak, splitting at the baseline median seeing of 5.24 pixels. All seven >3-sigma residuals occur among 331 baseline measurements, versus none among 29 event-window measurements. This is an exploratory split with unequal group sizes; it does not establish a causal seeing effect or justify deleting points. Regenerate with `node scripts/audit_seeing_residuals.js`.
+
+
+### Photometric likelihood sensitivity
+
+[Executed comparison](research/ogle-likelihood-audit.json) refits the actual OGLE measurements using magnitude-space and propagated flux-space Gaussian errors, then tests additive uncertainty floors and a seeing cut. The unblended PSPL timescale and conditional profile intervals are retained separately. No lens-mass inference. Reproduce with `node scripts/audit_ogle_likelihood.cjs`.
